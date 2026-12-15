@@ -1,0 +1,189 @@
+[
+ {
+  "shader": "Shader Graphs/AberrationShader",
+  "keywords": []
+ },
+ {
+  "shader": "Shader Graphs/AlgaeShader",
+  "keywords": []
+ },
+ {
+  "shader": "Shader Graphs/BlueHeartPulseShader",
+  "keywords": []
+ },
+ {
+  "shader": "Shader Graphs/BonusPass",
+  "keywords": []
+ },
+ {
+  "shader": "Shader Graphs/CrystalShimmer",
+  "keywords": []
+ },
+ {
+  "shader": "Shader Graphs/DamageScreen",
+  "keywords": []
+ },
+ {
+  "shader": "Shader Graphs/DirtWaterShader",
+  "keywords": []
+ },
+ {
+  "shader": "Shader Graphs/DuneShader",
+  "keywords": []
+ },
+ {
+  "shader": "Shader Graphs/Emissivesprite",
+  "keywords": [
+   "_FLIPBOOKBLENDING_OFF",
+   "_SURFACE_TYPE_TRANSPARENT"
+  ]
+ },
+ {
+  "shader": "Shader Graphs/FogShader",
+  "keywords": []
+ },
+ {
+  "shader": "Shader Graphs/HoverShader",
+  "keywords": []
+ },
+ {
+  "shader": "Shader Graphs/HumanShader",
+  "keywords": []
+ },
+ {
+  "shader": "Shader Graphs/Limb",
+  "keywords": []
+ },
+ {
+  "shader": "Shader Graphs/LiquidFill",
+  "keywords": []
+ },
+ {
+  "shader": "Shader Graphs/MagmaShader",
+  "keywords": []
+ },
+ {
+  "shader": "Shader Graphs/ObserverShader",
+  "keywords": []
+ },
+ {
+  "shader": "Shader Graphs/OilShader",
+  "keywords": []
+ },
+ {
+  "shader": "Shader Graphs/ProgressiveDestructShader",
+  "keywords": []
+ },
+ {
+  "shader": "Shader Graphs/RadBackground",
+  "keywords": []
+ },
+ {
+  "shader": "Shader Graphs/RadLine",
+  "keywords": []
+ },
+ {
+  "shader": "Shader Graphs/RainShader",
+  "keywords": []
+ },
+ {
+  "shader": "Shader Graphs/RedSludgeShader",
+  "keywords": []
+ },
+ {
+  "shader": "Shader Graphs/SapShader",
+  "keywords": []
+ },
+ {
+  "shader": "Shader Graphs/ScreenPass",
+  "keywords": []
+ },
+ {
+  "shader": "Shader Graphs/ScreenSpaceDistortion",
+  "keywords": []
+ },
+ {
+  "shader": "Shader Graphs/Snowfall",
+  "keywords": []
+ },
+ {
+  "shader": "Shader Graphs/WallHole",
+  "keywords": []
+ },
+ {
+  "shader": "Shader Graphs/WaterShader",
+  "keywords": []
+ },
+ {
+  "shader": "TextMeshPro/Bitmap",
+  "keywords": []
+ },
+ {
+  "shader": "TextMeshPro/Distance Field",
+  "keywords": []
+ },
+ {
+  "shader": "TextMeshPro/Distance Field",
+  "keywords": [
+   "UNDERLAY_ON"
+  ]
+ },
+ {
+  "shader": "TextMeshPro/Mobile/Distance Field",
+  "keywords": []
+ },
+ {
+  "shader": "TextMeshPro/Mobile/Distance Field",
+  "keywords": [
+   "OUTLINE_ON"
+  ]
+ },
+ {
+  "shader": "TextMeshPro/Mobile/Distance Field",
+  "keywords": [
+   "OUTLINE_ON",
+   "UNDERLAY_ON"
+  ]
+ },
+ {
+  "shader": "TextMeshPro/Sprite",
+  "keywords": []
+ },
+ {
+  "shader": "TextMeshPro/Sprite",
+  "keywords": [
+   "UNITY_UI_CLIP_RECT"
+  ]
+ },
+ {
+  "shader": "Universal Render Pipeline/2D/Sprite-Lit-Default",
+  "keywords": []
+ },
+ {
+  "shader": "Universal Render Pipeline/2D/Sprite-Lit-Default",
+  "keywords": [
+   "ETC1_EXTERNAL_ALPHA"
+  ]
+ },
+ {
+  "shader": "Universal Render Pipeline/2D/Sprite-Unlit-Default",
+  "keywords": []
+ },
+ {
+  "shader": "Universal Render Pipeline/2D/Sprite-Unlit-Default",
+  "keywords": [
+   "ETC1_EXTERNAL_ALPHA"
+  ]
+ },
+ {
+  "shader": "Universal Render Pipeline/Particles/Unlit",
+  "keywords": [
+   "_FLIPBOOKBLENDING_OFF",
+   "_SURFACE_TYPE_TRANSPARENT"
+  ]
+ },
+ {
+  "shader": "Universal Render Pipeline/Unlit",
+  "keywords": []
+ }
+]

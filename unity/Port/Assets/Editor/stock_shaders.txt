@@ -1,0 +1,40 @@
+Hidden/Core/FallbackError
+Hidden/Light2D-Point
+Hidden/Light2D-Shape
+Hidden/Light2D-Shape-Volumetric
+Hidden/Light2d-Point-Volumetric
+Hidden/Shader Graph/FallbackError
+Hidden/Shadow2DShadowSprite
+Hidden/Shadow2DUnshadowGeometry
+Hidden/Shadow2DUnshadowSprite
+Hidden/ShadowProjected2D
+Hidden/Universal Render Pipeline/Bloom
+Hidden/Universal Render Pipeline/BokehDepthOfField
+Hidden/Universal Render Pipeline/CameraMotionBlur
+Hidden/Universal Render Pipeline/Debug/DebugReplacement
+Hidden/Universal Render Pipeline/Edge Adaptive Spatial Upsampling
+Hidden/Universal Render Pipeline/FallbackError
+Hidden/Universal Render Pipeline/FinalPost
+Hidden/Universal Render Pipeline/GaussianDepthOfField
+Hidden/Universal Render Pipeline/LensFlareDataDriven
+Hidden/Universal Render Pipeline/LutBuilderHdr
+Hidden/Universal Render Pipeline/LutBuilderLdr
+Hidden/Universal Render Pipeline/PaniniProjection
+Hidden/Universal Render Pipeline/Sampling
+Hidden/Universal Render Pipeline/Scaling Setup
+Hidden/Universal Render Pipeline/Stop NaN
+Hidden/Universal Render Pipeline/SubpixelMorphologicalAntialiasing
+Hidden/Universal Render Pipeline/TemporalAA
+Hidden/Universal Render Pipeline/UberPost
+Hidden/Universal/BlitHDROverlay
+Hidden/Universal/CoreBlit
+Hidden/Universal/CoreBlitColorAndDepth
+Hidden/Universal/HDRDebugView
+TextMeshPro/Bitmap
+TextMeshPro/Distance Field
+TextMeshPro/Mobile/Distance Field
+TextMeshPro/Sprite
+Universal Render Pipeline/2D/Sprite-Lit-Default
+Universal Render Pipeline/2D/Sprite-Unlit-Default
+Universal Render Pipeline/Particles/Unlit
+Universal Render Pipeline/Unlit

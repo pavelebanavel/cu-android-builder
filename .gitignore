@@ -1,0 +1,50 @@
+# Reproducible outputs and large local experiments
+/build/
+/work/
+/logs/
+/.venv/
+
+# Locally installed Unity editor and generated project state
+/unity/2022.3.62f3/
+/unity/Port/Library/
+/unity/Port/Temp/
+/unity/Port/Obj/
+/unity/Port/Logs/
+/unity/Port/UserSettings/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Converted mods, runtime shims and the accessor manifest come from scripts/prepare_mods.sh
+/unity/Port/Assets/Plugins/Mods/*.dll
+/unity/Port/Assets/Plugins/Mods/portmods.accessors
+
+# .NET build output
+/tools/**/bin/
+/tools/**/obj/
+
+# Diagnostic logs from Harmony and from the player build
+HarmonyFileLog.log
+/unity/Port/HarmonyFileLog.log
+/unity/Port/logs/
+/unity/Port/build/
+
+# User-supplied game files and mods.  The two placeholder files keep the folders in the
+# repository after a clone; everything else in input/ stays local.
+/input/*
+!/input/game/
+!/input/mods/
+/input/game/*
+/input/mods/*
+!/input/game/.keep
+!/input/mods/.keep
+
+# Decompiled game code, generated game source and installable builds must never be
+# committed.  The builder regenerates Game.cs from the user's own copy of the game.
+/decomp/
+/notes/
+/unity/Port/Assets/Game/Game.cs
+*.apk
+*.aab
+*.apks
