@@ -88,13 +88,13 @@ python3 make_apk.py --mods "/path/to/mods" "/path/to/Casualties Unknown"
 
 Gamepad support comes from the Analog Expie mod, file `GamepadSupport.dll`
 ([Nexus: scavprototype/mods/578](https://www.nexusmods.com/scavprototype/mods/578)). Its
-rumble goes to the phone's vibrator, with or without a controller attached; a device with no
-vibration motor stays silent. On a phone without amplitude control it plays as short pulses
-with pauses, so the motor does not drone. **Vibration exists only with this mod**: the game
-itself never drives the phone's motor on Android, so a build without `GamepadSupport.dll`
-does not vibrate at all. The Port Settings list has a **Force vibration off** switch for
-muting the mod. Minigames also work with a finger: the paw snaps
-to the tap, so keypad digits and shrapnel are picked where you touch.
+rumble goes to the phone's vibration motor, with or without a controller attached; a
+device with no vibration motor stays silent. On a phone without amplitude control it plays
+as short pulses with pauses, so the motor does not drone. **Vibration exists only with this
+mod**: the game itself never drives the phone's motor on Android, so a build without
+`GamepadSupport.dll` does not vibrate at all. The Port Settings list has a **Force vibration
+off** switch for muting the mod. Minigames also work with a finger: the paw snaps to the
+tap, so keypad digits and shrapnel are picked where you touch.
 
 Tested mods: `GamepadSupport` for the controller, `QoL.Unknown` for inventory and UI, and
 `ComfortsUnknown.Performance` for performance. Other BepInEx mods are converted too, with no
