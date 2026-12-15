@@ -30,7 +30,9 @@ using UnityEngine.UI;
 //   Touch: never   never draw or map the touch layer (a physical controller only).
 // It also has one independent switch:
 //   Force vibration off  mute GamepadSupport's rumble even when the mod has it enabled;
-//                        a phone with no vibration motor is silent either way.
+//                        a phone with no vibration motor is silent either way.  There is
+//                        no vibration without that mod: the game never drives the phone's
+//                        motor by itself, only the mod's rumble calls do.
 // The choice is saved to <persistentDataPath>/touch/touch.json as touchMode and
 // forceVibrationOff.
 //
@@ -509,7 +511,7 @@ public sealed class PortMenu : MonoBehaviour
         }
 
         rows.Add(AddRow(list.transform, "Force vibration off",
-            "mute the phone even when the mod's rumble is on", 0, true));
+            "vibration comes from the GamepadSupport mod; mute it here", 0, true));
 
         Refresh();
         panelContainer.SetActive(false);

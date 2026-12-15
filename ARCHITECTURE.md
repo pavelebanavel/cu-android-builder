@@ -141,7 +141,7 @@ scene.
 | `PortTouchProtoArt.cs` | the embedded PNGs of the stick and the cluster and their inverted pressed look; a file of the same name in `touch/skin/` still wins |
 | `PortTouchSkip.cs` | hold-to-skip the intro (ring at 0.2 s, pause key at 1 s) |
 | `PortMenu.cs` | port settings as an object in the camp menu (touch mode rows Touch: auto / Touch: always / Touch: never, plus a Force vibration off switch), saved to `touch/touch.json` |
-| `PortPad.cs` | managed half of the pad backend: the methods `modconv` rewrites SDL's `DllImport`s to call; forwards to Java `PortPadBridge`. Also owns the rumble gate: the device's own vibration motor (`hasVibrator`) and the Force vibration off switch, so rumble needs no pad |
+| `PortPad.cs` | managed half of the pad backend: the methods `modconv` rewrites SDL's `DllImport`s to call; forwards to Java `PortPadBridge`. Also owns the rumble gate: the device's own vibration motor (`hasVibrator`) and the Force vibration off switch, so rumble needs no pad. Only the GamepadSupport mod calls it, so a build without that mod has no vibration at all |
 | `PortGamepadFixes.cs` | `PadTrace`: mirrors Unity and mod log messages and pad state into `padtrace.log`; creates `BepInEx/config` early. It is an instrument, not a fix |
 | `ComponentHolderShim.cs` | the VisualScripting extension methods the decompiled source calls (`GetComponent<T>` on `UnityEngine.Object`, `GetOrAddComponent`, ...) |
 | `SteamManagerStub.cs`, `RPCManagerStub.cs` | replace the Windows-only Steam and Discord managers the decompiled source expects |

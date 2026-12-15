@@ -87,6 +87,10 @@ GamepadSupport should own the pad.
   Sticks: X/Y (0x00/0x01) left, Z/RZ (0x03/0x04) right, LTRIGGER/RTRIGGER (0x02/0x05).
 - Rumble goes to the **phone vibrator** (`VibrationEffect.createOneShot`), not the pad.
   `VIBRATE` permission is added by `scripts/patch_manifest.py`.
+- That rumble is the **GamepadSupport mod's** (`SdlPad.Write` → `PortPad.WriteRumble`); the
+  game itself never drives the phone's motor on Android. A build without
+  `GamepadSupport.dll` has no vibration source at all, and the Force vibration off switch
+  then does nothing.
 - Pad key events are forwarded to the bridge and then to `super`, not consumed.
 - `Input.mousePresent` is false on the iQOO with a pad and no mouse. The mod's
   `PadBaseInput` did not override it, and `StandaloneInputModule.Process()` skips
